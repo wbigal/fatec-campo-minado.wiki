@@ -32,26 +32,11 @@ A resposta é que o recurso onde a concorrência ocorre possui um sólido tratam
 
 Quando o jogador efetua uma jogada válida, o seguinte fluxo ocorre na aplicação:
 
-```mermaid
-graph LR
-A(Navegador) -- 1: Requisição --> B(Web Server)
-B -- 4: Resposta --> A
-B -- 2: Transação --> C(Banco de Dados)
-C -- 3: Sucesso --> B
-B -- 5: pub --> D((Fila))
-D -- 6: Notifica subs --> E(Websocket)
-E -- 7: Broadcasting --> A
-```
+![](https://github.com/wbigal/fatec-campo-minado/blob/master/doc/success-flow.png)
 
 Quando a jogada é inválida pelo motivo de outro jogador ter feito a mesma jogada antes, o seguinte fluxo acontece:
 
-```mermaid
-graph LR
-A(Navegador) -- 1: Requisição --> B(Web Server)
-B -- 2: Transação --> C(Banco de Dados)
-C -- 3: Falha --> B
-B -- 4: Resposta --> A
-```
+![](https://raw.githubusercontent.com/wbigal/fatec-campo-minado/master/doc/fail-flow.png)
 
 ## Arquitetura
 
