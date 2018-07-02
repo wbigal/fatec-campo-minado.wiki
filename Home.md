@@ -59,5 +59,6 @@ O jogo foi desenvolvido para rodar no navegador do jogador. Para isso as seguint
 
  1. Linguagem e framework: **Ruby on Rails**
  2. Web server: **PUMA**
- 3. Banco de dados relacional: **Postgres**
- 4. Fila pub/sub: **REDIS**
+ 3. PaaS: **Heroku**
+ 4. Banco de dados relacional: **Postgres**
+ 5. Fila pub/sub: **REDIS**
